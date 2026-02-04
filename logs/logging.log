@@ -1,0 +1,152 @@
+[2026-01-26 22:46:47,258: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-26 22:46:47,261: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-26 22:49:38,753: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-26 22:49:38,757: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-26 22:49:38,759: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-28 22:08:58,965: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2026-01-28 22:08:58,967: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-28 22:08:58,970: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-28 22:08:58,970: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-28 22:08:58,971: ERROR: main: schema.yaml yamlfile is empty]
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\Python\New folder\firstproject01\src\datascience\utils\common.py", line 31, in read_yaml
+    return ConfigBox(content)
+  File "C:\Users\DELL\AppData\Roaming\Python\Python314\site-packages\box\box.py", line 295, in __init__
+    raise BoxValueError("First argument must be mapping or iterable")
+box.exceptions.BoxValueError: First argument must be mapping or iterable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\Python\New folder\firstproject01\main.py", line 8, in <module>
+    data_ingestion.initiate_data_ingestion()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Desktop\Python\New folder\firstproject01\src\datascience\pipeline\data_ingestion_pipeline.py", line 13, in initiate_data_ingestion
+    config=ConfigurationManager()
+  File "C:\Users\DELL\Desktop\Python\New folder\firstproject01\src\datascience\config\configuration.py", line 12, in __init__
+    self.schema=read_yaml(schema_filepath)
+                ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Roaming\Python\Python314\site-packages\ensure\main.py", line 872, in __call__
+    return_val = self.f(*args, **kwargs)
+  File "C:\Users\DELL\Desktop\Python\New folder\firstproject01\src\datascience\utils\common.py", line 33, in read_yaml
+    raise ValueError(f"{path_to_yaml} yamlfile is empty")
+ValueError: schema.yaml yamlfile is empty
+[2026-01-28 22:09:20,537: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2026-01-28 22:09:20,539: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-28 22:09:20,539: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-28 22:09:20,541: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-28 22:09:20,542: INFO: common: created directory at: artifacts]
+[2026-01-28 22:09:20,542: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-01-28 22:09:21,736: INFO: data_ingestion: artifacts/data_ingestion/data.zip download! with following info: 
+Connection: close
+Content-Length: 23329
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "c69888a4ae59bc5a893392785a938ccd4937981c06ba8a9d6a21aa52b4ab5b6e"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: 6665:2787E8:331C79:37E7BE:697A3CD9
+Accept-Ranges: bytes
+Date: Wed, 28 Jan 2026 17:09:20 GMT
+Via: 1.1 varnish
+X-Served-By: cache-mrs10537-MRS
+X-Cache: HIT
+X-Cache-Hits: 0
+X-Timer: S1769620161.817806,VS0,VE144
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: a1c4e708554d5d12c938c198707931ca7841106a
+Expires: Wed, 28 Jan 2026 17:14:20 GMT
+Source-Age: 0
+
+]
+[2026-01-28 22:09:21,775: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2026-01-30 22:05:29,797: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2026-01-30 22:05:29,800: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-30 22:05:29,802: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-30 22:05:29,804: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-30 22:05:29,805: INFO: common: created directory at: artifacts]
+[2026-01-30 22:05:29,806: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-01-30 22:05:29,806: INFO: data_ingestion: File already exists]
+[2026-01-30 22:05:29,828: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2026-01-30 22:05:29,828: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2026-01-30 22:05:29,830: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-30 22:05:29,831: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-30 22:05:29,833: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-30 22:05:29,834: INFO: common: created directory at: artifacts]
+[2026-01-30 22:05:29,834: ERROR: main: 'ConfigurationManager' object has no attribute 'get_data_validation_config']
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\Python\New folder\firstproject01\main.py", line 19, in <module>
+    data_ingestion.initiate_data_validation()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Desktop\Python\New folder\firstproject01\src\datascience\pipeline\data_validation_pipeline.py", line 13, in initiate_data_validation
+    data_validation_config = config.get_data_validation_config()
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigurationManager' object has no attribute 'get_data_validation_config'. Did you mean: 'get_data_ingestion_config'?
+[2026-01-30 22:06:36,704: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2026-01-30 22:06:36,706: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-30 22:06:36,707: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-30 22:06:36,709: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-30 22:06:36,710: INFO: common: created directory at: artifacts]
+[2026-01-30 22:06:36,710: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-01-30 22:06:36,710: INFO: data_ingestion: File already exists]
+[2026-01-30 22:06:36,714: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2026-01-30 22:06:36,715: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2026-01-30 22:06:36,717: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-30 22:06:36,717: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-30 22:06:36,720: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-30 22:06:36,720: INFO: common: created directory at: artifacts]
+[2026-01-30 22:06:36,721: INFO: common: created directory at: artifacts/data_validation]
+[2026-01-30 22:06:36,750: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
+
+x==========x]
+[2026-01-30 23:03:09,004: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2026-01-30 23:03:09,007: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-30 23:03:09,009: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-30 23:03:09,011: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-30 23:03:09,012: INFO: common: created directory at: artifacts]
+[2026-01-30 23:03:09,012: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-01-30 23:03:09,013: INFO: data_ingestion: File already exists]
+[2026-01-30 23:03:09,016: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2026-01-30 23:03:09,016: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2026-01-30 23:03:09,022: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-30 23:03:09,026: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-30 23:03:09,031: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-30 23:03:09,034: INFO: common: created directory at: artifacts]
+[2026-01-30 23:03:09,035: INFO: common: created directory at: artifacts/data_validation]
+[2026-01-30 23:03:09,115: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
+
+x==========x]
+[2026-01-30 23:03:09,115: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2026-01-30 23:03:09,120: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-30 23:03:09,121: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-30 23:03:09,123: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-30 23:03:09,124: INFO: common: created directory at: artifacts]
+[2026-01-30 23:03:09,126: INFO: common: created directory at: artifacts/data_transformation]
+[2026-01-30 23:03:09,163: INFO: data_transformation: Splited data into training and test sets]
+[2026-01-30 23:03:09,163: INFO: data_transformation: (1199, 12)]
+[2026-01-30 23:03:09,164: INFO: data_transformation: (400, 12)]
+[2026-01-30 23:03:09,164: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
+
+x==========x]
+[2026-01-30 23:03:09,165: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2026-01-30 23:03:09,167: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-01-30 23:03:09,168: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-01-30 23:03:09,170: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-01-30 23:03:09,170: INFO: common: created directory at: artifacts]
+[2026-01-30 23:03:09,171: INFO: common: created directory at: artifacts/model_trainer]
+[2026-01-30 23:03:09,290: INFO: main: >>>>>> stage Model Trainer stage completed <<<<<<
+
+x==========x]
